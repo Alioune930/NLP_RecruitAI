@@ -1,0 +1,10 @@
+# Ignorer l'environnement virtuel
+.venv/
+
+# Ignorer les fichiers générés
+__pycache__/
+*.pyc
+
+# Ignorer les fichiers temporaires ou personnels
+*.log
+*.DS_Store
